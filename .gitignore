@@ -1,0 +1,16 @@
+node_modules/
+.venv/
+venv/
+myenv/
+env/
+__pycache__/
+*.pyc
+.next/
+dist/
+build/
+target/
+.cache/
+.pytest_cache/
+.DS_Store
+*.log
+**/.git__disabled/

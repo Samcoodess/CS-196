@@ -1,0 +1,36 @@
+<GuessTheWord>:
+    orientation: 'vertical'
+    Label:
+        text: 'Guess the word!'
+        font_size: '20sp'
+        size_hint_y: None
+        height: '48dp'
+    TextInput:
+        id: guess_input
+        multiline: False
+        size_hint_y: None
+        height: '48dp'
+        on_text_validate: root.guess = self.text
+    Button:
+        text: 'Guess'
+        size_hint_y: None
+        height: '48dp'
+        on_release: 
+            lbl.text = root.check_guess()
+            guess_input.text = ''
+    Label:
+        id: lbl
+        text: ''
+        size_hint_y: None
+        height: '48dp'
+    Button:
+        text: 'Quit'
+        size_hint_y: None
+        height: '48dp'
+        on_release: app.stop()
+    # Button:
+    #     text: 'Save'
+    #     on_release: app.save_game()
+    # Button:
+    #     text: 'Load'
+    #     on_release: app.load_game()
